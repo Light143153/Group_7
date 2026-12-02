@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Around The World</title>
+    <style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #e8f0ff, #75b9e8);
+}
+.about {
+    text-align: center;
+    padding: 25px;
+    max-width: 600px;
+    margin: auto;
+}
+h1 {
+    color: #293c9b;
+    font-size: 38px;
+}
+p {
+    color: #444;
+    font-size: 13px;
+    line-height: 1.6;
+}
+.places {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+.places img {
+    width: 30%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.contact {
+    background: white;
+    padding: 15px;
+    margin: 20px auto;
+    border-radius: 12px;
+    width: 75%;
+    box-shadow: 0 3px 10px #aaa;
+}
+
+    body{
+            font-family: Arial;
+            line-height: 30px;
+        }
+        /*header*/
+        header{
+            background-color: rgb(104, 129, 211);
+            color: rgb(83, 207, 197);
+            text-align: center;
+            padding: 20px;
+        }
+        header img{
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            vertical-align: middle;
+        }
+        header h1{
+            display: inline-block;
+            vertical-align: middle;
+            margin-left: 15px;
+        }
+        /*nav links*/
+        nav{
+            background-color: rgb(0, 0, 0);
+            padding: 5px;
+            text-align: center;
+        }
+        nav a{
+            text-decoration: none;
+            color: rgb(176, 155, 240);
+            padding: 10px;
+            font-weight: bold;
+        }
+        nav a:hover, .intro a:hover{
+            background-color: rgb(17, 87, 238);
+            color: rgb(30, 30, 63);
+            border-radius: 7px;
+        }
+        /*main*/  
+        main{
+            width: 90%;
+            margin: 30px auto;/*top-bottom, horizontally centered*/
+        }
+        section h2{
+            color: rgb(0, 0, 0);
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        .intro{
+            background: linear-gradient(to right, rgb(129, 44, 226), rgb(132, 112, 204));
+            color: #000000;
+            padding: 50px 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+        .intro a{
+            background-color: rgb(43, 69, 185);
+            text-decoration: none;
+            border-radius: 5px;
+            color: rgb(0, 0, 0);
+            padding: 20px;
+            font-weight: bold;
+        }
+        /*destination*/
+        .popular{
+            width: 30%;
+            margin: 10px;
+            display: inline-block;
+            box-shadow: 2px 3px 10px rgba(233, 220, 220, 0.3);
+        }
+        .popular img{
+            width: 100%;
+            height: 200px;
+        }
+        .popular h3, .popular p{
+            margin: 15px;
+        }
+        .popular h3{
+            color:rgb(71, 54, 155)
+        }
+        /*Travel Tips*/
+        .tips{
+            background-color: rgb(73, 99, 146);
+            border-left: 7px solid rgb(58, 121, 214);
+            border-radius: 10px;
+            padding: 20px;
+        }
+        ul{
+            padding: 20px;
+        }
+        section{
+            margin-top: 30px;
+        }
+       
+        /*footer*/
+        footer{
+            background-color: rgb(135, 183, 192);
+            color: rgb(31, 115, 194);
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        footer a{
+            color:#2e36ad;
+            text-decoration: none;
+        }
+</style>
+</head>
+<body>
+    <link rel="icon" href="images (1).png" type="image/icon">
+</head>
+<body>
+    <!--header-->
+    <header>
+        <img src="image (1).png" alt="Logo">
+        <h1>Travel Around The World</h1>
+    </header>
+    <!--Navigation Links-->
+       <main>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="travel_tips.html">Travel Tips</a>
+            <a href="aboutus.html">About Us</a>
+            
+        </nav>
+        <!--intro section-->
+        <section class="intro">
+            <h1>Travel Around The World</h1>
+            <p>Welcome to our travel website!</p>
+            <p>Discover amazing places, experience local culture, and create unforgettable memories.</p><br>
+            <a href="destinations.html">Explore More &rightarrow;</a>
+        </section>
+        <!--Destination-->
+        <section class="destination">
+            <h1>Popular Destinations</h1>
+            <article class="popular">
+               <img src="download (6) (2).jpg" alt="switzerland">
+               <h3>Switzerland</h3>
+               <p>Experience the breathtaking landscapes and rich culture of Switzerland.</p>
+            </article>
+            <article class="popular">
+                <img src="download (7) (2).jpg" alt="japan">
+                <h3>Japan</h3>
+                <p>Immerse yourself in the unique blend of traditional and modern culture in Japan.</p>
+            </article>
+            <article class="popular">
+                <img src="france (1).jpg" alt="france">
+                <h3>France</h3>
+                <p>Experience the rich culture, delicious cuisine, and stunning architecture of France.</p>
+               </article>  
+            </article>
+            <!--Travel Tips-->
+            <section class="tips">
+                <h1>Travel Tips</h1>
+                <ul>
+                     <li>Plan ahead and research your destination.</li>
+                    <li>Respect local customs and traditions.</li>
+                    <li>Keep the environment clean.</li>
+                    <li>Bring water and suitable clothing.</li>
+                    <li>Check local travel advice before your trip.</li>
+                </ul>
+            </section>
+        </section>
+        </main>
+       <!--footer-->
+       <footer>
+        <p>&star; &starf; Travel Around The World &star; &starf;</p>
+        <p>Contact <a href="https://www.gmail.com">Email Us</a></p>
+        <p>Copyright &copy; 2026. All right reserved.</p>
+        <title>About Us</title>
+        <title>About Us</title>
+       </footer>
+ 
+</body>
+</html>
